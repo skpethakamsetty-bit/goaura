@@ -1,3 +1,4 @@
+/* reset kosam idi */
 * {
   margin: 0;
   padding: 0;
@@ -5,6 +6,7 @@
   scroll-behavior: smooth;
 }
 
+/* body background set chesa */
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background:
@@ -14,7 +16,7 @@ body {
   line-height: 1.6;
 }
 
-/* Navbar */
+/* navbar styling */
 .navbar {
   background: rgba(8, 20, 38, 0.75);
   backdrop-filter: blur(12px);
@@ -50,7 +52,7 @@ body {
   color: #38bdf8;
 }
 
-/* Hero Section */
+/* hero section */
 .hero {
   text-align: center;
   padding: 80px 20px 40px;
@@ -88,7 +90,6 @@ body {
   box-shadow: 0 12px 30px rgba(56, 189, 248, 0.6);
 }
 
-/* Section Titles */
 .section-title {
   font-size: 2rem;
   text-align: center;
@@ -97,7 +98,7 @@ body {
   letter-spacing: 1px;
 }
 
-/* Carousel */
+/* slider / carousel */
 .carousel-section {
   width: 84%;
   margin: 50px auto;
@@ -150,7 +151,7 @@ body {
   font-size: 0.98rem;
 }
 
-/* Destination Cards (Hover Reveal) */
+/* cards hover chesthe details kanipinchadaniki */
 .packages-section {
   width: 84%;
   margin: 70px auto;
@@ -256,7 +257,7 @@ body {
   opacity: 0.92;
 }
 
-/* Footer */
+/* footer */
 .footer {
   text-align: center;
   padding: 25px;
@@ -267,7 +268,7 @@ body {
   margin-top: 60px;
 }
 
-/* ===== package.html : destination picker + cost breakdown (pure CSS) ===== */
+/* package.html kosam CSS */
 .dest-state {
   display: none;
 }
@@ -332,7 +333,7 @@ body {
   content: "Select";
 }
 
-/* The selected destination card lights up */
+/* select chesina card highlight avvadaniki */
 #d-canberra:checked ~ #destinations .pkg-card[for="d-canberra"],
 #d-cairo:checked ~ #destinations .pkg-card[for="d-cairo"],
 #d-ankara:checked ~ #destinations .pkg-card[for="d-ankara"],
@@ -376,7 +377,7 @@ body {
   content: "\2713 Selected";
 }
 
-/* Cost breakdown section */
+/* cost breakdown box */
 .booking-section {
   width: 84%;
   margin: 60px auto;
@@ -396,7 +397,7 @@ body {
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
 }
 
-/* Only the panel of the chosen destination is shown */
+/* select chesina place panel mathrame chupinchali */
 #d-canberra:checked ~ #booking-calc #panel-canberra,
 #d-cairo:checked ~ #booking-calc #panel-cairo,
 #d-ankara:checked ~ #booking-calc #panel-ankara,
@@ -473,7 +474,7 @@ body {
   font-size: 1.15rem;
 }
 
-/* Mobile Responsive */
+/* mobile lo sarigga ravadaniki */
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
@@ -490,8 +491,6 @@ body {
     height: 300px;
   }
 }
-
-
 
 html {
   scroll-behavior: smooth;
@@ -569,8 +568,7 @@ html {
   height: 16px;
 }
 
-/* CSS3 LIVE MATH: Add values for each checked radio option */
-/* 1. Destinations */
+/* radio select chesthe counter value add avthadi */
 .d-kashi:checked  { counter-increment: total-fare 13500; }
 .d-gold:checked   { counter-increment: total-fare 14500; }
 .d-goa:checked    { counter-increment: total-fare 15500; }
@@ -582,31 +580,26 @@ html {
 .d-aus:checked    { counter-increment: total-fare 165000; }
 .d-fin:checked    { counter-increment: total-fare 185000; }
 
-/* 2. Travel Mode */
 .t-none:checked        { counter-increment: total-fare 0; }
 .t-train:checked       { counter-increment: total-fare 3500; }
 .t-dom-flight:checked  { counter-increment: total-fare 9500; }
 .t-intl-flight:checked { counter-increment: total-fare 48000; }
 
-/* 3. Hotel Category */
 .h-3star:checked { counter-increment: total-fare 0; }
 .h-4star:checked { counter-increment: total-fare 8000; }
 .h-5star:checked { counter-increment: total-fare 22000; }
 
-/* 4. Meals */
 .m-bf:checked  { counter-increment: total-fare 0; }
 .m-map:checked { counter-increment: total-fare 4500; }
 .m-ap:checked  { counter-increment: total-fare 9000; }
 
-/* 5. Sightseeing Cab */
 .c-shared:checked  { counter-increment: total-fare 0; }
 .c-private:checked { counter-increment: total-fare 7500; }
 
-/* 6. Visa & GST */
 .x-dom:checked  { counter-increment: total-fare 1500; }
 .x-intl:checked { counter-increment: total-fare 8500; }
 
-/* Total Bar Display */
+/* total bar style */
 .total-bar {
   margin-top: 30px;
   padding: 22px 28px;
@@ -648,7 +641,7 @@ html {
   box-shadow: 0 10px 25px rgba(56, 189, 248, 0.45);
 }
 
-/* Pure CSS Confirmation Box */
+/* confirm click chesthe vache popup */
 .confirm-popup {
   display: none;
   margin-top: 18px;
@@ -671,4 +664,5 @@ html {
   font-size: 0.88rem;
   text-decoration: underline;
 }
+```[cite: 2, 6, 8]
 
